@@ -1,0 +1,12 @@
+{
+  "chain_id": "voviet-l1-testnet",
+  "chain_name": "Voviet L1 Chain",
+  "consensus": "Proof of Stake",
+  "validators": [
+    {
+      "moniker": "voviet-validator",
+      "identity": "Vviet121292"
+    }
+  ],
+  "status": "active"
+}
